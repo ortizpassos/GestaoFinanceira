@@ -1,0 +1,128 @@
+{
+  "board": {
+    "name": "Gestao Financeira - Scrum Board",
+    "defaultLists": false
+  },
+  "lists": [
+    { "name": "Backlog", "pos": "top" },
+    { "name": "Sprint 1", "pos": "bottom" },
+    { "name": "Sprint 2", "pos": "bottom" },
+    { "name": "Sprint 3", "pos": "bottom" },
+    { "name": "Sprint 4", "pos": "bottom" },
+    { "name": "Sprint 5", "pos": "bottom" },
+    { "name": "Sprint 6", "pos": "bottom" },
+    { "name": "Sprint 7", "pos": "bottom" },
+    { "name": "Sprint 8", "pos": "bottom" },
+    { "name": "Sprint 9", "pos": "bottom" },
+    { "name": "Sprint 10", "pos": "bottom" },
+    { "name": "Sprint 11", "pos": "bottom" },
+    { "name": "Sprint 12", "pos": "bottom" },
+    { "name": "Sprint 13", "pos": "bottom" },
+    { "name": "Sprint 14", "pos": "bottom" },
+    { "name": "Sprint 15", "pos": "bottom" },
+    { "name": "Sprint 16", "pos": "bottom" },
+    { "name": "Sprint 17", "pos": "bottom" },
+    { "name": "Sprint 18", "pos": "bottom" },
+    { "name": "Sprint 19", "pos": "bottom" },
+    { "name": "Sprint 20", "pos": "bottom" },
+    { "name": "Sprint 21", "pos": "bottom" },
+    { "name": "Sprint 22", "pos": "bottom" },
+    { "name": "Sprint 23", "pos": "bottom" },
+    { "name": "Sprint 24", "pos": "bottom" },
+    { "name": "Sprint 25", "pos": "bottom" },
+    { "name": "Concluído", "pos": "bottom" }
+  ],
+  "cards": [
+    { "name": "Definir backlog inicial", "desc": "Reunir todas as ideias e necessidades para o produto", "idList": "Sprint 1", "pos": "bottom" },
+    { "name": "Criar repositório no GitHub", "desc": "Configurar repositório principal do projeto", "idList": "Sprint 1", "pos": "bottom" },
+    { "name": "Configurar Trello e workflows", "desc": "Definir colunas, regras e automações", "idList": "Sprint 1", "pos": "bottom" },
+
+    { "name": "Configurar ambiente de desenvolvimento", "desc": "Instalar dependências e configurar IDE", "idList": "Sprint 2", "pos": "bottom" },
+    { "name": "Implementar autenticação básica", "desc": "Cadastro e login de usuários", "idList": "Sprint 2", "pos": "bottom" },
+    { "name": "Criar layout inicial do sistema", "desc": "Header, sidebar e rodapé", "idList": "Sprint 2", "pos": "bottom" },
+
+    { "name": "Desenvolver CRUD de usuários", "desc": "Criar, listar, editar e excluir usuários", "idList": "Sprint 3", "pos": "bottom" },
+    { "name": "Criar API REST para usuários", "desc": "Endpoints para gerenciamento", "idList": "Sprint 3", "pos": "bottom" },
+    { "name": "Testes unitários de usuários", "desc": "Cobrir principais casos", "idList": "Sprint 3", "pos": "bottom" },
+
+    { "name": "Desenvolver CRUD de operações", "desc": "Cadastro e gestão de operações", "idList": "Sprint 4", "pos": "bottom" },
+    { "name": "Criar API REST para operações", "desc": "Endpoints para operações", "idList": "Sprint 4", "pos": "bottom" },
+    { "name": "Integração front-end e back-end", "desc": "Conectar interface com API", "idList": "Sprint 4", "pos": "bottom" },
+
+    { "name": "CRUD de grupos", "desc": "Gerenciar grupos no sistema", "idList": "Sprint 5", "pos": "bottom" },
+    { "name": "API REST de grupos", "desc": "Endpoints de criação e listagem", "idList": "Sprint 5", "pos": "bottom" },
+    { "name": "Permissões por grupo", "desc": "Controlar acesso por grupo", "idList": "Sprint 5", "pos": "bottom" },
+
+    { "name": "Sistema de autenticação por código", "desc": "Código master e somente leitura", "idList": "Sprint 6", "pos": "bottom" },
+    { "name": "Proteção de rotas no front", "desc": "Controle de acesso por nível", "idList": "Sprint 6", "pos": "bottom" },
+    { "name": "Testar fluxo de login", "desc": "Simular acessos de usuários", "idList": "Sprint 6", "pos": "bottom" },
+
+    { "name": "Tela de produção geral", "desc": "Mostrar progresso geral do sistema", "idList": "Sprint 7", "pos": "bottom" },
+    { "name": "Barras de progresso coloridas", "desc": "Vermelho, laranja, amarelo e verde", "idList": "Sprint 7", "pos": "bottom" },
+    { "name": "Ajustar WebSocket para produção", "desc": "Dados em tempo real", "idList": "Sprint 7", "pos": "bottom" },
+
+    { "name": "Cadastro de operações via web", "desc": "Permitir inclusão pelo navegador", "idList": "Sprint 8", "pos": "bottom" },
+    { "name": "Excluir operações via web", "desc": "Botão de exclusão com confirmação", "idList": "Sprint 8", "pos": "bottom" },
+    { "name": "Testar exclusão segura", "desc": "Evitar remoção acidental", "idList": "Sprint 8", "pos": "bottom" },
+
+    { "name": "Cadastro de grupos via web", "desc": "Formulário de criação", "idList": "Sprint 9", "pos": "bottom" },
+    { "name": "Excluir grupos via web", "desc": "Com restrição master", "idList": "Sprint 9", "pos": "bottom" },
+    { "name": "Validação de grupo em uso", "desc": "Bloquear exclusão se tiver usuários", "idList": "Sprint 9", "pos": "bottom" },
+
+    { "name": "Cadastro de usuários via web", "desc": "Formulário com validações", "idList": "Sprint 10", "pos": "bottom" },
+    { "name": "Excluir usuários via web", "desc": "Somente master pode excluir", "idList": "Sprint 10", "pos": "bottom" },
+    { "name": "Controle de permissões por operação", "desc": "Definir quem acessa o quê", "idList": "Sprint 10", "pos": "bottom" },
+
+    { "name": "Melhorar layout web", "desc": "Usar Bootstrap 5 e responsividade", "idList": "Sprint 11", "pos": "bottom" },
+    { "name": "Estilizar formulários", "desc": "Inputs e botões customizados", "idList": "Sprint 11", "pos": "bottom" },
+    { "name": "Otimizar experiência do usuário", "desc": "Feedback visual nas ações", "idList": "Sprint 11", "pos": "bottom" },
+
+    { "name": "Integração com WiFi Manager", "desc": "Configurar acesso inicial", "idList": "Sprint 12", "pos": "bottom" },
+    { "name": "Desbloqueio após botão físico", "desc": "Pressionar encoder para liberar", "idList": "Sprint 12", "pos": "bottom" },
+    { "name": "Tela inicial de espera", "desc": "Animação no OLED", "idList": "Sprint 12", "pos": "bottom" },
+
+    { "name": "Otimizar WebSocket", "desc": "Reconexão automática", "idList": "Sprint 13", "pos": "bottom" },
+    { "name": "Tratamento de erros no back-end", "desc": "Logs e mensagens claras", "idList": "Sprint 13", "pos": "bottom" },
+    { "name": "Melhorar segurança", "desc": "Evitar injeção de comandos", "idList": "Sprint 13", "pos": "bottom" },
+
+    { "name": "Relatórios CSV", "desc": "Exportar produção", "idList": "Sprint 14", "pos": "bottom" },
+    { "name": "Envio de relatórios por e-mail", "desc": "Automático no fim do dia", "idList": "Sprint 14", "pos": "bottom" },
+    { "name": "Filtros de dados", "desc": "Por período e operação", "idList": "Sprint 14", "pos": "bottom" },
+
+    { "name": "Dashboard de indicadores", "desc": "KPIs principais", "idList": "Sprint 15", "pos": "bottom" },
+    { "name": "Gráficos no front", "desc": "Usar Chart.js", "idList": "Sprint 15", "pos": "bottom" },
+    { "name": "Ajuste de performance", "desc": "Carregar dados sob demanda", "idList": "Sprint 15", "pos": "bottom" },
+
+    { "name": "Testes de estresse", "desc": "Simular uso intenso", "idList": "Sprint 16", "pos": "bottom" },
+    { "name": "Correção de bugs críticos", "desc": "Erros de travamento", "idList": "Sprint 16", "pos": "bottom" },
+    { "name": "Refatoração de código", "desc": "Melhorar legibilidade", "idList": "Sprint 16", "pos": "bottom" },
+
+    { "name": "Sistema de notificações", "desc": "Alertar eventos importantes", "idList": "Sprint 17", "pos": "bottom" },
+    { "name": "Logs de auditoria", "desc": "Registrar ações de usuários", "idList": "Sprint 17", "pos": "bottom" },
+    { "name": "Integração com Telegram", "desc": "Enviar alertas no app", "idList": "Sprint 17", "pos": "bottom" },
+
+    { "name": "Controle de versão do firmware", "desc": "Marcar builds", "idList": "Sprint 18", "pos": "bottom" },
+    { "name": "Atualização OTA", "desc": "Enviar nova versão via WiFi", "idList": "Sprint 18", "pos": "bottom" },
+    { "name": "Testar rollback", "desc": "Voltar versão anterior", "idList": "Sprint 18", "pos": "bottom" },
+
+    { "name": "Melhorar armazenamento local", "desc": "Usar Preferences com segurança", "idList": "Sprint 19", "pos": "bottom" },
+    { "name": "Backup de dados", "desc": "Salvar e restaurar", "idList": "Sprint 19", "pos": "bottom" },
+    { "name": "Sincronização com servidor", "desc": "Enviar dados de produção", "idList": "Sprint 19", "pos": "bottom" },
+
+    { "name": "Controle de múltiplas linhas", "desc": "Gerenciar várias produções", "idList": "Sprint 20", "pos": "bottom" },
+    { "name": "Relatórios por linha", "desc": "Separar dados", "idList": "Sprint 20", "pos": "bottom" },
+    { "name": "Comparativo de produtividade", "desc": "Analisar desempenho", "idList": "Sprint 20", "pos": "bottom" },
+
+    { "name": "Melhoria no controle de acesso", "desc": "Perfis mais granulares", "idList": "Sprint 21", "pos": "bottom" },
+    { "name": "Revisão de permissões", "desc": "Verificar consistência", "idList": "Sprint 21", "pos": "bottom" },
+    { "name": "Testes de penetração", "desc": "Simular ataques", "idList": "Sprint 21", "pos": "bottom" },
+
+    { "name": "Manual do usuário", "desc": "Documentar uso do sistema", "idList": "Sprint 22", "pos": "bottom" },
+    { "name": "Documentação técnica", "desc": "Arquitetura e APIs", "idList": "Sprint 22", "pos": "bottom" },
+    { "name": "Treinamento de equipe", "desc": "Apresentar funcionalidades", "idList": "Sprint 22", "pos": "bottom" },
+
+    { "name": "Validação final", "desc": "Testes de aceitação", "idList": "Sprint 23", "pos": "bottom" },
+    { "name": "Deploy para produção", "desc": "Versão final do sistema", "idList": "Sprint 23", "pos": "bottom" },
+    { "name": "Encerramento do projeto", "desc": "Reunião final e lições aprendidas", "idList": "Sprint 23", "pos": "bottom" }
+  ]
+}
